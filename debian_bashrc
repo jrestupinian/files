@@ -1,0 +1,13 @@
+export PATH="/opt/nvim/bin:$PATH"
+export PATH="/home/josee/.local/bin:$PATH"
+eval "$(starship init bash)"
+
+# Default editor
+export EDITOR=/opt/nvim/bin/nvim
+export VISUAL=/opt/nvim/bin/nvim
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"                   # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion
+
+export LS_COLORS="$LS_COLORS:ow=01;34:tw=01;34:st=01;34"
